@@ -2,7 +2,7 @@ import logoBarcelona from "../assets/logo-barcelona.svg";
 import logoRealMadrid from "../assets/logo-real-madrid.svg";
 import logoPsg from "../assets/logo-psg.svg";
 
-/*==== BRASILEIRAO ====*/
+/* BRASILEIRAO */
 import logoVasco from "../assets/logo-vasco.svg";
 import logoFlamengo from "../assets/logo-flamengo.svg";
 import logoPalmeiras from "../assets/logo-palmeiras.svg";
@@ -17,7 +17,7 @@ import logoCruzeiro from "../assets/logo-cruzeiro.svg";
 import logoGalo from "../assets/logo-galo.svg";
 import logoFluminense from "../assets/logo-fluminense.svg";
 
-/*==== LA LIGA ====*/
+/* LA LIGA */
 import logoRealSociedad from "../assets/logo-real-sociedad.svg";
 import logoVilarreal from "../assets/logo-vilarreal.svg";
 import logoRealBetis from "../assets/logo-real-betis.svg";

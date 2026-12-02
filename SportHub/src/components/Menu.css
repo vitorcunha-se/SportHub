@@ -125,7 +125,7 @@
 }
 .menu__seta { width: 18px; height: 18px; stroke-width: 2; transition: transform 0.2s; }
 
-/* === Menu Recolhido mostra só os emblemas === */
+/* Menu Recolhido mostra só os icones */
 .menu--mini .menu__seta { transform: rotate(180deg); }
 .menu--mini .menu__rotulo,
 .menu--mini .menu__grupo,
@@ -133,7 +133,7 @@
 .menu--mini .menu__seguindo-bloco { display: none; }
 .menu--mini .menu__item { justify-content: center; padding: 10px; }
 
-/* ==== No celular o menu vira barra inferior ====*/
+/*  No celular o menu vira barra inferior */
 @media (max-width: 860px) {
   .menu,
   .menu--mini {

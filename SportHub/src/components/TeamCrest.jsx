@@ -1,4 +1,4 @@
-/** Ajustes decorativos dos times */
+/* Ajustes decorativos dos times */
 export default function TeamCrest({ time, tamanho = 64 }) {
 
     if (time.logo) {

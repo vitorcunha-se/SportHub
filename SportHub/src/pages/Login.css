@@ -8,8 +8,8 @@
     --border-light: #cbd5e1;
     --accent-blue: #1769ff;
     --accent-hover: #0d56d8;
-    --accent-blue-texto: #0f5bd6; /* azul para TEXTO sobre fundo claro (contraste 5,7:1) */
-    --text-placeholder: #5b6b82;  /* cinza legível sobre branco e sobre #f8fafc (contraste 5,2:1) */
+    --accent-blue-texto: #0f5bd6;
+    --text-placeholder: #5b6b82;
 }
 
 * {
@@ -133,8 +133,6 @@
     box-shadow: 0 0 0 3px rgba(23, 105, 255, 0.15);
 }
 
-/* A borda e o fundo ficam no wrapper; o input e o botão "Mostrar" são vizinhos,
-   sem um por cima do outro (o Lighthouse exige alvos de toque sem sobreposição). */
 .password-input-wrapper {
     display: flex;
     align-items: center;

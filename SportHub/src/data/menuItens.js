@@ -1,3 +1,4 @@
+/* Itens do home*/
 export const ITENS_PADRAO = [
   { id: "inicio", rotulo: "Início", icone: "home" },
   { id: "partidas", rotulo: "Partidas", icone: "ball", grupo: "Acompanhar" },

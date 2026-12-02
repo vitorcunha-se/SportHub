@@ -5,7 +5,7 @@ export function statusDoJogo(jogo) {
   return "agendado";
 }
 
-/* === Agrupa os gamecards para utilizar no carrossel ===*/
+/* Agrupa os gamecards para utilizar no carrossel */
 export function agruparPorCampeonato(jogos) {
   const grupos = new Map();
   jogos.forEach((jogo) => {

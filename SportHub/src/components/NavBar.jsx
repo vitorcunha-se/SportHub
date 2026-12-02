@@ -15,13 +15,6 @@ const ESPORTES = [
     { id: "futebol-de-areia", rotulo: "⚽ Futebol de Areia" },
 ];
 
-/**
- * Props (vêm do App.jsx):
- *  - ativo         id do esporte selecionado ("todos", "futebol", "basquete"...)
- *  - aoSelecionar  chamada com o id do esporte clicado; o App decide para qual página ir
- *
- * Botões (e não <a href>): clicar não recarrega a página, então o usuário continua logado.
- */
 function NavBar({ ativo = "todos", aoSelecionar }) {
 
     return (
